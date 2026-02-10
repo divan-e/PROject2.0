@@ -1,0 +1,2 @@
+[info] 00:00:00.100 Привет! SpritePro создан neoxider — https://github.com/NeoXider/SpritePro (main.py:18 <module>)
+[warning] 00:00:00.100 [Sprite] не удалось загрузить изображение для объекта Sprite из 'Images/start_fon.webp' (main.py:20 <module>)
